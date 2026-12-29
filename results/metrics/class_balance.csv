@@ -1,0 +1,3 @@
+set,positive_rate,rows,negatives_per_positive
+training pool,0.0993,379267,9.0719
+rows seen in fine-tuning,0.3733,100864,1.6786

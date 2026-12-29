@@ -1,0 +1,4 @@
+split,area,random,self
+test,0.1563,0.5761,0.2675
+train,0.2487,0.4822,0.2691
+validation,0.154,0.5819,0.2641

@@ -1,0 +1,6 @@
+*
+!requirements-service.txt
+!src
+!api
+!results/checkpoints/best
+**/__pycache__
