@@ -1,5 +1,7 @@
 # Ranking Clinical Trial Outcomes in Publication Abstracts with a BiomedBERT Cross-Encoder
 
+[![tests](https://github.com/r97vf893u/biomedbert-outcome-ranking/actions/workflows/tests.yml/badge.svg)](https://github.com/r97vf893u/biomedbert-outcome-ranking/actions/workflows/tests.yml)
+
 A clinical trial registers its primary outcome in ClinicalTrials.gov, and the publication reports
 that outcome in prose. This project fine-tunes a biomedical text encoder to find the sentences of an
 abstract that report a registered outcome, and compares it with two baselines on identical
@@ -166,6 +168,7 @@ under seed 13, which was fixed before training.
 | `api/main.py` | Web service |
 | `EDA/eda.ipynb` | Description of the labeled set |
 | `tests/` | Unit tests |
+| `.github/workflows/tests.yml` | Automated test run |
 | `results/metrics/` | Tables, rankings, and the report |
 | `results/ablations/` | Ablation tables |
 
@@ -229,7 +232,8 @@ shorter than 25 characters are skipped. The command `make api` starts the servic
 The command `make test` runs without network access or a trained checkpoint. The suite covers the
 registry filters, section labels, sentence splitting, splits, candidate pools, BM25, ranking,
 metrics, significance tests, the report, ablation variants, out-of-memory recovery, interrupted
-training, and request validation.
+training, and request validation. GitHub Actions runs it on every push to `main` and on every pull
+request.
 
 ## Limitations
 
