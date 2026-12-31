@@ -174,7 +174,8 @@ under seed 13, which was fixed before training.
 
 ## Running the pipeline
 
-The pinned versions were used with Python 3.14.
+The pinned versions are used with Python 3.14. The reported results were produced with `torch` 2.12.0
+and `transformers` 5.13.0.
 
 ```
 pip install -r requirements.txt
